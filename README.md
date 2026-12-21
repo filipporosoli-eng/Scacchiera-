@@ -3,4 +3,4 @@
 Gioco di geopolitica per la scuola media.
 
 - Gioco: https://filipporosoli-eng.github.io/Scacchiera-/
-- Regole: https://filipporosoli-eng.github.io/Scacchiera-/regole.html
+- Materiale da stampare: https://filipporosoli-eng.github.io/Scacchiera-/materiale-da-stampare.pdf
